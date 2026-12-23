@@ -8,9 +8,14 @@
   <meta name="description" content="Escolha a pizza, monte o pedido e envie pronto pelo WhatsApp. Delivery, retirada e salão no Centro de Luziânia, das 18h às 23h40.">
   <meta name="theme-color" content="#f0e8db">
   <link rel="icon" type="image/webp" href="./img/logo.webp">
-  <link rel="preload" href="./img/pizza-margherita.webp" as="image" type="image/webp" fetchpriority="high">
-  <script type="module" crossorigin src="./assets/index-Ci0sRWJw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CnGbFU6c.css">
+  <link rel="preload" href="./img/cel/pizza-margherita.webp" as="image" type="image/webp" fetchpriority="high" media="(max-width: 759px)">
+  <link rel="preload" href="./img/pizza-margherita.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 760px)">
+  <link rel="preload" href="./assets/ClashDisplay-Bold-DPMaIpsk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/ClashDisplay-Semibold-DHOpcw9y.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/Gambetta-SemiboldItalic-jz6cG199.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/CabinetGrotesk-Medium-eM6zIJLo.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Bpc1B_kT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-QuoYrwdn.css">
 </head>
 <body class="is-loading">
   <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir para o pedido</a>
@@ -43,10 +48,10 @@
         </div>
 
         <div class="win" aria-hidden="true">
-          <div class="win__layer win__layer--forno"><img src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
-          <div class="win__layer win__layer--massa"><img src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--forno"><picture><source media="(max-width: 759px)" srcset="img/cel/forno.webp"><img fetchpriority="low" src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></picture></div>
+          <div class="win__layer win__layer--massa"><picture><source media="(max-width: 759px)" srcset="img/cel/massa.webp"><img fetchpriority="low" src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></picture></div>
           <div class="win__layer win__layer--kraft"></div>
-          <div class="win__layer win__layer--caixa"><img src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <div class="win__layer win__layer--caixa"><picture><source media="(max-width: 759px)" srcset="img/cel/caixa-base.webp"><img fetchpriority="low" src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></picture></div>
           <i class="win__lip"></i>
         </div>
 
@@ -54,7 +59,7 @@
         <div class="pz" aria-hidden="true">
           <i class="pz__shadow"></i>
           <div class="pz__body">
-            <img class="pz__whole" src="./img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async">
+            <picture><source media="(max-width: 759px)" srcset="img/cel/pizza-margherita.webp"><img class="pz__whole" src="./img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async"></picture>
             <div class="pz__slices"></div>
             <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
             <i class="pz__fire"></i>
@@ -62,11 +67,11 @@
         </div>
 
         <div class="platter" aria-hidden="true">
-          <div class="plate"><i class="plate__shadow"></i><img src="./img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async"></div>
-          <div class="plate"><i class="plate__shadow"></i><img src="./img/pizza-marinara.webp" alt="" width="1400" height="1400" decoding="async"></div>
-          <div class="plate"><i class="plate__shadow"></i><img src="./img/pizza-calabresa.webp" alt="" width="1400" height="1400" decoding="async"></div>
-          <div class="plate"><i class="plate__shadow"></i><img src="./img/pizza-4queijos.webp" alt="" width="1400" height="1400" decoding="async"></div>
-          <div class="plate"><i class="plate__shadow"></i><img src="./img/pizza-portuguesa.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><picture><source media="(max-width: 759px)" srcset="img/cel/pizza-margherita.webp"><img src="./img/pizza-margherita.webp" alt="" width="1400" height="1400" decoding="async"></picture></div>
+          <div class="plate"><i class="plate__shadow"></i><picture><source media="(max-width: 759px)" srcset="img/cel/pizza-marinara.webp"><img fetchpriority="low" src="./img/pizza-marinara.webp" alt="" width="1400" height="1400" decoding="async"></picture></div>
+          <div class="plate"><i class="plate__shadow"></i><picture><source media="(max-width: 759px)" srcset="img/cel/pizza-calabresa.webp"><img fetchpriority="low" src="./img/pizza-calabresa.webp" alt="" width="1400" height="1400" decoding="async"></picture></div>
+          <div class="plate"><i class="plate__shadow"></i><picture><source media="(max-width: 759px)" srcset="img/cel/pizza-4queijos.webp"><img fetchpriority="low" src="./img/pizza-4queijos.webp" alt="" width="1400" height="1400" decoding="async"></picture></div>
+          <div class="plate"><i class="plate__shadow"></i><picture><source media="(max-width: 759px)" srcset="img/cel/pizza-portuguesa.webp"><img fetchpriority="low" src="./img/pizza-portuguesa.webp" alt="" width="1400" height="1400" decoding="async"></picture></div>
         </div>
 
         <!-- camadas da frente: a tampa da caixa e o card de pedido -->
@@ -198,7 +203,7 @@
     </div>
     <div class="rodape__scene">
       <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">Du’Cheff</span></p>
-      <img class="rodape__land" src="./img/gravura.webp" alt="Gravura vermelha de campos de trigo, pés de tomate e uma casa com forno a lenha" width="2000" height="900" loading="lazy" decoding="async">
+      <picture><source media="(max-width: 759px)" srcset="img/cel/gravura.webp"><img class="rodape__land" src="./img/gravura.webp" alt="Gravura vermelha de campos de trigo, pés de tomate e uma casa com forno a lenha" width="2000" height="900" loading="lazy" decoding="async"></picture>
     </div>
     <div class="rodape__end">
       <img class="rodape__logo" src="./img/logo.webp" alt="" width="300" height="300" loading="lazy">
